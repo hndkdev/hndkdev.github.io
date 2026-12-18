@@ -1,0 +1,290 @@
+/* ==================== INITIATIVES ==================== */
+
+.initiatives {
+  padding-block: var(--space-16);
+}
+
+.initiatives .container {
+  max-width: 1040px;
+}
+
+.initiatives .section-header {
+  max-width: 680px;
+  margin-bottom: var(--space-10);
+}
+
+.initiatives .section-subtitle {
+  display: inline-block;
+  margin-bottom: var(--space-2);
+  color: var(--color-accent);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.initiatives .section-title {
+  margin-bottom: var(--space-3);
+}
+
+.initiatives .section-description {
+  max-width: 620px;
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+}
+
+.initiative-card {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.initiative-card__header,
+.initiative-card__content,
+.initiative-card__footer {
+  min-width: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-bg);
+}
+
+.initiative-card__header {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  background:
+    linear-gradient(115deg, var(--color-bg-alt), var(--color-bg) 72%);
+}
+
+.initiative-card__identity {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.initiative-card__logo {
+  display: grid;
+  width: 3.5rem;
+  height: 3.5rem;
+  flex: 0 0 3.5rem;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 32%, transparent);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-bg);
+}
+
+.initiative-card__logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.initiative-card__identity h3 {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-xl);
+}
+
+.initiative-card__type,
+.detail-label {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.initiative-card__status {
+  flex: 0 0 auto;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 28%, transparent);
+  border-radius: 999px;
+  color: var(--color-accent-hover);
+  background-color: var(--color-bg);
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+}
+
+html.dark .initiative-card__status {
+  color: var(--color-accent);
+}
+
+.initiative-card__content {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background-color: transparent;
+  border: 0;
+}
+
+.initiative-card__content > p {
+  grid-column: span 5;
+  align-self: stretch;
+  margin: 0;
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-muted);
+  background-color: var(--color-bg);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+.initiative-card__details {
+  grid-column: span 7;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.initiative-card__details > div {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-bg);
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+.initiative-card__details > div:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-accent);
+}
+
+.initiative-card__details > div:last-child {
+  grid-column: 1 / -1;
+  background-color: var(--color-bg-alt);
+}
+
+.initiative-card__details strong {
+  color: var(--color-primary);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+}
+
+.initiative-card__footer {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--space-5) var(--space-6);
+  background-color: var(--color-bg);
+}
+
+.initiative-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-accent);
+  font-weight: var(--font-semibold);
+  text-decoration: none;
+  transition: gap var(--transition-fast), color var(--transition-fast);
+}
+
+.initiative-card__link:hover {
+  gap: var(--space-3);
+  color: var(--color-accent-hover);
+}
+
+@media (max-width: 767px) {
+  .initiatives {
+    width: 100%;
+    padding-block: var(--space-12);
+    overflow-x: clip;
+  }
+
+  .initiatives .container,
+  .initiative-card {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .initiative-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  .initiative-card__header,
+  .initiative-card__content,
+  .initiative-card__footer {
+    grid-column: 1;
+    min-width: 0;
+  }
+
+  .initiative-card__header {
+    padding: var(--space-4);
+  }
+
+  .initiative-card__content {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+    padding: 0;
+  }
+
+  .initiative-card__content > p,
+  .initiative-card__details {
+    grid-column: 1;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .initiative-card__content > p {
+    padding: var(--space-5);
+    font-size: var(--text-base);
+    overflow-wrap: anywhere;
+  }
+
+  .initiative-card__details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+
+  .initiative-card__details > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    padding: var(--space-4);
+  }
+
+  .initiative-card__details strong {
+    overflow-wrap: anywhere;
+  }
+
+  .initiative-card__footer {
+    padding: var(--space-4);
+  }
+}
+
+@media (max-width: 480px) {
+  .initiative-card__header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .initiative-card__details {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .initiative-card__details > div:last-child {
+    grid-column: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .initiative-card__details > div,
+  .initiative-card__link {
+    transition: none;
+  }
+}

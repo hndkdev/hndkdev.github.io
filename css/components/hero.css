@@ -31,6 +31,17 @@
   margin-bottom: var(--space-6);
 }
 
+.hero__accent {
+  display: block;
+  width: clamp(3.5rem, 12vw, 6rem);
+  height: 4px;
+  margin-top: calc(var(--space-6) * -1);
+  margin-bottom: var(--space-6);
+  border-radius: 999px;
+  background-color: var(--color-accent);
+  transform-origin: left center;
+}
+
 .hero__description {
   font-size: var(--text-lg);
   color: var(--color-text-muted);

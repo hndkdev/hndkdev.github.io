@@ -5,19 +5,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Handika - Informatics Engineering Student & Developer with project experience in web development, REST APIs, NLP, and game development.">
+    content="Muhamad Handika Mawardi, lulusan Teknik Informatika dan Junior Software Developer dengan pengalaman proyek pengembangan aplikasi web, REST API, NLP, dan game edukasi.">
+  <meta name="author" content="Muhamad Handika Mawardi">
+
   <!-- Open Graph -->
-  <meta property="og:title" content="MyPortfolio">
+  <meta property="og:title" content="Muhamad Handika Mawardi | Portfolio">
   <meta property="og:description"
-    content="Aspriring Software Developer. Building web applications, REST APIs, and AI/NLP tools.">
+    content="Portofolio Muhamad Handika Mawardi, lulusan Teknik Informatika yang berfokus pada software dan web development.">
   <meta property="og:type" content="website">
-  <title>hndkdev | MyPortfolio</title>
+
+  <title>Muhamad Handika Mawardi | Portfolio</title>
 
   <link rel="icon" type="image/x-icon" href="assets/img/favicon/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
   <link rel="manifest" href="assets/img/favicon/site.webmanifest">
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,6 +37,7 @@
   <link rel="stylesheet" href="css/components/skills.css">
   <link rel="stylesheet" href="css/components/projects.css">
   <link rel="stylesheet" href="css/components/education.css">
+  <link rel="stylesheet" href="css/components/initiatives.css">
   <link rel="stylesheet" href="css/components/contact.css">
   <link rel="stylesheet" href="css/components/footer.css">
 </head>
@@ -40,21 +45,18 @@
 <body>
   <nav class="navbar">
     <div class="navbar__container">
-      <!-- Logo -->
-      <a href="index.html#hero" class="navbar__logo">hndkdev</a>
+      <a href="#hero" class="navbar__logo">hndkdev</a>
 
-      <!-- Menu (WAJIB ada id="navbar-menu") -->
       <ul class="navbar__menu" id="navbar-menu">
-        <li><a href="index.html#about" class="navbar__link">About</a></li>
-        <li><a href="index.html#skills" class="navbar__link">Skills</a></li>
-        <li><a href="index.html#projects" class="navbar__link">Projects</a></li>
-        <li><a href="index.html#education" class="navbar__link">Education</a></li>
-        <li><a href="index.html#contact" class="navbar__link">Contact</a></li>
+        <li><a href="#about" class="navbar__link">Tentang</a></li>
+        <li><a href="#skills" class="navbar__link">Keahlian</a></li>
+        <li><a href="#projects" class="navbar__link">Proyek</a></li>
+        <li><a href="#education" class="navbar__link">Pendidikan</a></li>
+        <li><a href="#contact" class="navbar__link">Kontak</a></li>
       </ul>
 
-      <!-- Actions (Dark Mode + Hamburger) -->
       <div class="navbar__actions">
-        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Ubah tema">
           <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -68,12 +70,12 @@
             <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
             <line x1="1" y1="12" x2="3" y2="12"></line>
             <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
             <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
           </svg>
         </button>
 
-        <button type="button" class="navbar__toggle" id="navbar-toggle" aria-label="Toggle Menu"
+        <button type="button" class="navbar__toggle" id="navbar-toggle" aria-label="Buka menu"
           aria-controls="navbar-menu" aria-expanded="false">
           <span class="navbar__toggle-bar"></span>
           <span class="navbar__toggle-bar"></span>
@@ -83,30 +85,25 @@
     </div>
   </nav>
 
-
-  <!-- ==============================
-       MAIN CONTENT
-       ============================== -->
   <main>
-
     <!-- HERO -->
     <section class="hero" id="hero">
       <div class="container">
         <div class="hero__content">
-          <span class="hero__label">Informatics Engineering Graduate</span>
+          <span class="hero__label">Lulusan Teknik Informatika | S.Kom.</span>
           <h1 class="hero__title">
-            Membangun aplikasi dan proyek perangkat lunak melalui teknologi web, NLP, dan game development.
+            Muhamad Handika Mawardi
           </h1>
-
+          <span class="hero__accent" aria-hidden="true"></span>
           <p class="hero__description">
-            Fresh graduate Teknik Informatika dengan pengalaman mengembangkan proyek
-            web, REST API, NLP, dan game edukasi. Saat ini terbuka terhadap peluang
-            sebagai junior developer.
+            Junior Software Developer yang memiliki ketertarikan pada pengembangan aplikasi web,
+            backend, dan integrasi teknologi. Saya mengembangkan proyek menggunakan Python, PHP,
+            JavaScript, serta teknologi pendukung seperti REST API dan Natural Language Processing.
           </p>
           <div class="hero__actions">
-            <a href="#projects" class="btn btn-primary">View Projects</a>
-            <a href="https://github.com/hndkdev" target="_blank" rel="noopener noreferrer"
-              class="btn btn-secondary">GitHub</a>
+            <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+            <a href="assets\CV_Muhamad_Handika_Mawardi_ATS.pdf" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary">Unduh CV</a>
           </div>
         </div>
       </div>
@@ -117,29 +114,28 @@
       <div class="container">
         <div class="about__content">
           <div class="about__text">
-            <h2>About Me</h2>
+            <h2>Tentang Saya</h2>
             <p>
-              Saya merupakan lulusan Teknik Informatika dari Universitas Cendekia Abditama dengan gelar Sarjana Komputer
-              (S.Kom.).
-              Saya memiliki minat pada pengembangan perangkat lunak dan aplikasi berbasis web, serta pengalaman
-              mengembangkan berbagai proyek,
-              Mulai dari aplikasi web, REST API, penerapan Natural Language Processing (NLP), hingga game edukasi.
-              <br>
-            <p>
-              Saya terbiasa menggunakan Python, PHP, JavaScript, HTML, dan CSS, serta berbagai framework dan tools
-              sesuai kebutuhan proyek.
-              Pengalaman tersebut diperoleh melalui proyek akademik, kegiatan pengabdian kepada masyarakat,
-              dan pengembangan mandiri.
+              Saya merupakan lulusan S1 Teknik Informatika dari Universitas Cendekia Abditama
+              dan telah memperoleh gelar Sarjana Komputer (S.Kom.). Saya memiliki minat pada
+              pengembangan perangkat lunak, khususnya aplikasi berbasis web.
             </p>
             <p>
-              Saat ini, saya terbuka terhadap kesempatan berkarier di bidang software dan web development,
-              khususnya pada posisi Junior Software Developer atau Junior Web Developer.
+              Pengalaman saya diperoleh melalui proyek akademik, kegiatan pengabdian kepada
+              masyarakat, dan pengembangan mandiri. Beberapa proyek yang pernah dikerjakan
+              mencakup aplikasi web, pengembangan REST API, penerapan NLP untuk klasifikasi teks,
+              serta game edukasi berbasis HTML5.
             </p>
-            <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+            <p>
+              Dalam mengembangkan proyek, saya menggunakan teknologi sesuai kebutuhan, antara lain
+              Python, PHP, JavaScript, HTML, CSS, FastAPI, Laravel, dan basis data relasional.
+              Saya terbuka terhadap kesempatan berkarier pada bidang software development
+              maupun web development, terutama untuk posisi junior.
+            </p>
+            <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
           </div>
           <div class="about__image">
-            <!-- Pastikan file ini ada di folder assets/img/ -->
-            <img src="assets/img/profile2.webp" alt="Foto profil Dika"
+            <img src="assets/img/profile2.webp" alt="Foto Muhamad Handika Mawardi"
               style="width:100%; height:100%; object-fit:cover; border-radius:var(--radius-lg);">
           </div>
         </div>
@@ -149,11 +145,11 @@
     <!-- SKILLS -->
     <section class="skills section section-alt" id="skills">
       <div class="container">
-        <h2>Technical Skills</h2>
+        <h2>Keahlian Teknis</h2>
         <div class="skills__grid">
 
           <div class="skills__category">
-            <h3>Languages</h3>
+            <h3>Bahasa Pemrograman</h3>
             <ul class="skills__list">
               <li class="skill-tag">Python</li>
               <li class="skill-tag">PHP</li>
@@ -164,7 +160,7 @@
           </div>
 
           <div class="skills__category">
-            <h3>Web Development</h3>
+            <h3>Web Development & Backend</h3>
             <ul class="skills__list">
               <li class="skill-tag">FastAPI</li>
               <li class="skill-tag">Flask</li>
@@ -176,17 +172,9 @@
           </div>
 
           <div class="skills__category">
-            <h3>Game Development</h3>
+            <h3>Data & Machine Learning</h3>
             <ul class="skills__list">
-              <li class="skill-tag">GDevelop</li>
-              <li class="skill-tag">html5</li>
-            </ul>
-          </div>
-
-          <div class="skills__category">
-            <h3>AI / Machine Learning</h3>
-            <ul class="skills__list">
-              <li class="skill-tag">NLP</li>
+              <li class="skill-tag">Natural Language Processing</li>
               <li class="skill-tag">Scikit-learn</li>
               <li class="skill-tag">TF-IDF</li>
               <li class="skill-tag">SVM</li>
@@ -200,8 +188,10 @@
               <li class="skill-tag">MySQL</li>
               <li class="skill-tag">SQLite</li>
               <li class="skill-tag">SQLAlchemy</li>
+              <li class="skill-tag">Google Sheets</li>
               <li class="skill-tag">GitHub</li>
-              <li class="skill-tag">VS Code</li>
+              <li class="skill-tag">Visual Studio Code</li>
+              <li class="skill-tag">GDevelop 5</li>
             </ul>
           </div>
 
@@ -213,23 +203,28 @@
     <section class="projects section" id="projects">
       <div class="container">
         <div class="projects__header">
-          <h2>Featured Projects</h2>
-          <p>Beberapa proyek yang menunjukkan kemampuan saya dalam web development, AI/NLP, dan game development.</p>
+          <h2>Proyek Pilihan</h2>
+          <p>
+            Beberapa proyek akademik, kolaboratif, dan mandiri yang pernah saya kerjakan
+            sebagai bagian dari proses belajar dan pengembangan kemampuan.
+          </p>
         </div>
 
         <div class="projects__grid">
+          <div class="projects__track">
 
           <!-- Project 1: Smart Task Manager -->
           <article class="project-card">
-            <img src="assets/img/Screenshot Halaman Logo.webp" alt="Screenshot Smart Task Manager"
+            <img src="assets/img/Screenshot Halaman Logo.webp" alt="Tampilan Smart Task Manager"
               class="project-card__image" loading="lazy">
             <div class="project-card__body">
-              <span class="project-card__category">Web App / AI / NLP</span>
+              <span class="project-card__category">Web Application | Undergraduate Thesis</span>
               <h3 class="project-card__title">Smart Task Manager</h3>
               <p class="project-card__desc">
-                Aplikasi web untuk membantu pengelolaan tugas akademik mahasiswa dengan
-                mengklasifikasikan kategori dan tingkat prioritas tugas berdasarkan deskripsi teks.
-                Sistem menggunakan NLP, TF-IDF, dan SVM yang diintegrasikan melalui REST API berbasis FastAPI.
+                Aplikasi web untuk membantu mahasiswa mengelola tugas akademik.
+                Sistem menerapkan Natural Language Processing dengan TF-IDF dan
+                Support Vector Machine (SVM) untuk mengklasifikasikan kategori serta
+                tingkat prioritas tugas berdasarkan deskripsi teks melalui REST API FastAPI.
               </p>
               <div class="project-card__tech">
                 <span>Python</span>
@@ -241,22 +236,23 @@
               </div>
               <div class="project-card__links">
                 <a href="project.html?project=smart-task-manager" target="_blank" rel="noopener noreferrer"
-                  class="project-card__link">View Details</a>
+                  class="project-card__link">Lihat Detail</a>
               </div>
             </div>
           </article>
 
           <!-- Project 2: SIPADUKA -->
           <article class="project-card">
-            <img src="assets/img/proj-sipaduka.jpg" alt="Screenshot SIPADUKA" class="project-card__image"
-              loading="lazy">
+            <img src="assets/img/proj-sipaduka.jpg" alt="Tampilan aplikasi SIPADUKA"
+              class="project-card__image" loading="lazy">
             <div class="project-card__body">
-              <span class="project-card__category">Web App / API Integration</span>
+              <span class="project-card__category">Web Application | Community Service</span>
               <h3 class="project-card__title">SIPADUKA</h3>
               <p class="project-card__desc">
-                Aplikasi web untuk mendukung pendataan penduduk dan keluarga di Kelurahan Panunggangan Barat.
-                Sistem menyediakan pengelolaan, pencarian, dan pembaruan data kependudukan dengan integrasi
-                Laravel, Google Apps Script, Google Sheets, dan Fonte API.
+                Sistem informasi berbasis web untuk mendukung pendataan penduduk dan keluarga
+                di Kelurahan Panunggangan Barat. Saya berkontribusi dalam pengembangan frontend
+                dan backend bersama tim, termasuk integrasi Laravel, Google Apps Script,
+                Google Sheets, dan Fonte API.
               </p>
               <div class="project-card__tech">
                 <span>Laravel</span>
@@ -266,21 +262,22 @@
               </div>
               <div class="project-card__links">
                 <a href="project.html?project=sipaduka" target="_blank" rel="noopener noreferrer"
-                  class="project-card__link">View Details</a>
+                  class="project-card__link">Lihat Detail</a>
               </div>
             </div>
           </article>
 
           <!-- Project 3: YaumiApp -->
           <article class="project-card">
-            <img src="assets/img/proj-yaumiapp.webp" alt="Screenshot YaumiApp" class="project-card__image"
-              loading="lazy">
+            <img src="assets/img/proj-yaumiapp.webp" alt="Tampilan proyek YaumiApp"
+              class="project-card__image" loading="lazy">
             <div class="project-card__body">
-              <span class="project-card__category">Web Application</span>
+              <span class="project-card__category">Personal Project | In Development</span>
               <h3 class="project-card__title">YaumiApp</h3>
               <p class="project-card__desc">
-                Aplikasi web pendamping ibadah harian yang membantu pengguna mencatat dan memantau amal yaumiyah
-                melalui checklist, riwayat ibadah, manajemen profil, serta jadwal sholat dan pengingat waktu sholat.
+                Proyek aplikasi web mandiri yang dirancang sebagai pendamping pencatatan
+                amal yaumiyah dan evaluasi aktivitas ibadah harian. Proyek ini masih dalam
+                tahap pengembangan dan penyempurnaan.
               </p>
               <div class="project-card__tech">
                 <span>PHP</span>
@@ -290,21 +287,22 @@
               </div>
               <div class="project-card__links">
                 <a href="project.html?project=yaumiapp" target="_blank" rel="noopener noreferrer"
-                  class="project-card__link">View Details</a>
+                  class="project-card__link">Lihat Detail</a>
               </div>
             </div>
           </article>
+
           <!-- Project 4: Petualangan Kuis Budi -->
           <article class="project-card">
-            <img src="assets/img/proj-kuis-budi.png" alt="Screenshot Petualangan Kuis Budi" class="project-card__image"
-              loading="lazy">
+            <img src="assets/img/proj-kuis-budi.png" alt="Tampilan game Petualangan Kuis Budi"
+              class="project-card__image" loading="lazy">
             <div class="project-card__body">
               <span class="project-card__category">Educational Game</span>
               <h3 class="project-card__title">Petualangan Kuis Budi</h3>
               <p class="project-card__desc">
-                Game edukasi berbasis petualangan yang menggabungkan eksplorasi dengan kuis pembelajaran
-                untuk siswa sekolah dasar. Dikembangkan menggunakan GDevelop 5 dan ditujukan sebagai
-                media pembelajaran interaktif berbasis HTML5.
+                Game edukasi berbasis petualangan yang menggabungkan eksplorasi dan kuis
+                pembelajaran untuk siswa sekolah dasar. Dikembangkan menggunakan GDevelop 5
+                dengan mekanisme permainan dan materi kuis pada beberapa mata pelajaran.
               </p>
               <div class="project-card__tech">
                 <span>GDevelop 5</span>
@@ -312,81 +310,241 @@
               </div>
               <div class="project-card__links">
                 <a href="project.html?project=kuis-budi" target="_blank" rel="noopener noreferrer"
-                  class="project-card__link">View Details</a>
+                  class="project-card__link">Lihat Detail</a>
               </div>
             </div>
           </article>
+
+          </div>
+        </div>
+        <div class="projects__carousel-controls" aria-label="Kontrol carousel proyek">
+          <span class="projects__carousel-status" aria-hidden="true">01 / 04</span>
+          <button class="projects__carousel-button" type="button" data-project-direction="-1"
+            aria-label="Lihat proyek sebelumnya">&#8592;</button>
+          <button class="projects__carousel-button" type="button" data-project-direction="1"
+            aria-label="Lihat proyek berikutnya">&#8594;</button>
         </div>
       </div>
     </section>
+
+
+<!-- ==================== INITIATIVES ==================== -->
+<section id="initiatives" class="initiatives section">
+    <div class="container">
+
+        <div class="section-header">
+            <span class="section-subtitle">Beyond Projects</span>
+            <h2 class="section-title">Inisiatif & Pengalaman</h2>
+            <p class="section-description">
+                Inisiatif mandiri dalam menerapkan kemampuan
+                pengembangan teknologi dan membangun solusi digital.
+            </p>
+        </div>
+
+        <div class="initiative-card">
+
+            <div class="initiative-card__header">
+                <div class="initiative-card__identity">
+                    <div class="initiative-card__logo">
+                        <img src="assets/img/Logo H Biru Gradien Berkilau.png"
+                          alt="Logo HNDK Creative">
+                    </div>
+
+                    <div>
+                        <h3>HNDK Creative</h3>
+                        <span class="initiative-card__type">
+                            Personal Business Initiative
+                        </span>
+                    </div>
+                </div>
+
+                <span class="initiative-card__status">
+                    In Development
+                </span>
+            </div>
+
+            <div class="initiative-card__content">
+                <p>
+                    HNDK Creative merupakan inisiatif usaha mandiri
+                    yang saya bangun di bidang layanan digital,
+                    dengan fokus pada pengembangan dan pemeliharaan
+                    website untuk individu, profesional, dan pelaku usaha.
+                </p>
+
+                <div class="initiative-card__details">
+                    <div>
+                        <span class="detail-label">Peran</span>
+                        <strong>Founder & Web Developer</strong>
+                    </div>
+
+                    <div>
+                        <span class="detail-label">Bidang</span>
+                        <strong>Website Development</strong>
+                    </div>
+
+                    <div>
+                        <span class="detail-label">Layanan</span>
+                        <strong>
+                            Landing Page, Business Profile,
+                            Portfolio Website, Website Maintenance
+                        </strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="initiative-card__footer">
+                <a href="https://hndkcreative.pages.dev/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="initiative-card__link">
+                    Kunjungi Website
+                    <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
 
     <!-- EDUCATION -->
     <section class="education section section-alt" id="education">
       <div class="container">
         <div class="education__content">
-          <h2>Education</h2>
+          <h2>Pendidikan</h2>
           <div class="education__item">
-            <h3 class="education__degree">Teknik Informatika</h3>
-            <p class="education__school">Universitas Cendekia Abditama</p>
+            <h3 class="education__degree">Sarjana Komputer (S.Kom.)</h3>
+            <p class="education__school">Teknik Informatika | Universitas Cendekia Abditama</p>
             <span class="education__year">2022 - 2026</span>
-          </div>
-          <div class="education__item">
-            <h3 class="education__degree">Ilmu Pengetahuan Sosial</h3>
-            <p class="education__school">SMAN 5 Kota Tangerang</p>
-            <span class="education__year">2019 - 2022</span>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- ACHIEVEMENT -->
+    <section class="education section" id="achievement">
+      <div class="container">
+        <div class="education__content">
+          <h2>Pencapaian</h2>
+          <div class="education__item achievement__item">
+            <button class="achievement__image-preview" type="button" aria-label="Lihat foto pencapaian">
+              <img src="assets/img/achievement.webp" alt="Foto penghargaan Juara 4 Business Idea Pitching Competition"
+                class="education__image">
+            </button>
+            <h3 class="education__degree">Juara 4 Business Idea Pitching Competition</h3>
+            <p class="education__school">SONIC UCA 2025</p>
+            <p class="education__description">Difasilitasi oleh HUB UMKM PLN UID Banten.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="achievement__dialog" aria-label="Pratinjau foto pencapaian">
+      <button class="achievement__dialog-close" type="button" aria-label="Tutup pratinjau">&times;</button>
+      <img src="assets/img/achievement.webp" alt="Foto penghargaan Juara 4 Business Idea Pitching Competition">
+    </dialog>
+
+
+<!-- CERTIFICATION -->
+<section class="education section" id="certification">
+    <div class="container">
+        <div class="education__content">
+            <h2>Sertifikat Pelatihan</h2>
+
+            <div class="education__item certification__item">
+                <button
+                    class="certification__image-preview"
+                    type="button"
+                    aria-label="Lihat sertifikat Dasar-Dasar Python">
+
+                    <img
+                        src="assets/img/certificate-python.webp"
+                        alt="Sertifikat penyelesaian pelatihan Dasar-Dasar Python dari BISA.AI Academy"
+                        class="education__image">
+                </button>
+
+                <h3 class="education__degree">
+                    Dasar-Dasar Python
+                </h3>
+
+                <p class="education__school">
+                    BISA.AI Academy
+                </p>
+
+                <p class="education__description">
+                    Sertifikat penyelesaian pelatihan asinkronus
+                    dasar pemrograman Python.
+                </p>
+
+                <p class="education__description">
+                    14 Oktober 2026
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<dialog class="certification__dialog"
+    aria-label="Pratinjau sertifikat Dasar-Dasar Python">
+
+    <button
+        class="certification__dialog-close"
+        type="button"
+        aria-label="Tutup pratinjau">&times;</button>
+
+    <img
+        src="assets/img/certificate-python.webp"
+        alt="Sertifikat Dasar-Dasar Python BISA.AI Academy">
+</dialog>
+
+    
     <!-- CONTACT -->
-    <section class="contact section" id="contact">
+    <section class="contact section section-alt" id="contact">
       <div class="container">
         <div class="contact__content">
-          <h2>Let's Connect</h2>
+          <h2>Kontak</h2>
           <p>
-            I'm open to internship and junior developer opportunities. Feel free to reach out if you'd like to
-            collaborate or discuss a project.
+            Saya terbuka terhadap peluang di bidang software development dan web development,
+            serta kesempatan untuk berkolaborasi dalam pengembangan proyek.
+            Silakan hubungi saya melalui salah satu kanal berikut.
           </p>
           <div class="contact__links">
-            <a href="mailto:email-anda@gmail.com" class="contact__link">Email</a>
+            <a href="mailto:muh.handika.m@gmail.com" class="contact__link">Email</a>
             <a href="https://linkedin.com/in/muhamad-handika-mawardi-69692132a" target="_blank"
               rel="noopener noreferrer" class="contact__link">LinkedIn</a>
             <a href="https://github.com/hndkdev" target="_blank" rel="noopener noreferrer"
               class="contact__link">GitHub</a>
             <a href="https://instagram.com/hndkdev" target="_blank" rel="noopener noreferrer"
-              class="contact__link">instagram</a>
+              class="contact__link">Instagram</a>
           </div>
-          <a href="assets/CV-Muhamad-Handika-Mawardi-ATS.pdf" download class="btn btn-primary">Download CV</a>
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- ==============================
-       FOOTER
-       ============================== -->
   <footer class="footer">
     <div class="container">
-      <span class="footer__copy">&copy; <span id="tahun"></span> hndkdev. All rights reserved.</span>
+      <span class="footer__copy">
+        &copy; <span id="tahun"></span> Muhamad Handika Mawardi. All rights reserved.
+      </span>
       <script>
         document.getElementById("tahun").textContent = new Date().getFullYear();
       </script>
       <div class="footer__links">
-        <a href="https://github.com/hndkdev" target="_blank" rel="noopener noreferrer" class="footer__link">GitHub</a>
+        <a href="https://github.com/hndkdev" target="_blank" rel="noopener noreferrer"
+          class="footer__link">GitHub</a>
         <a href="https://instagram.com/hndkdev" target="_blank" rel="noopener noreferrer"
-          class="footer__link">instagram</a>
-        <a href="https://linkedin.com/in/muhamad-handika-mawardi-69692132a" target="_blank" rel="noopener noreferrer"
-          class="footer__link">LinkedIn</a>
+          class="footer__link">Instagram</a>
+        <a href="https://linkedin.com/in/muhamad-handika-mawardi-69692132a" target="_blank"
+          rel="noopener noreferrer" class="footer__link">LinkedIn</a>
         <a href="mailto:muh.handika.m@gmail.com" class="footer__link">Email</a>
       </div>
     </div>
   </footer>
 
-  <!-- JavaScript -->
   <script src="js/main.js"></script>
-
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script type="module" src="js/animations.js"></script>
 </body>
 
 </html>

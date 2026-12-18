@@ -96,13 +96,21 @@
 }
 
 .project-page__tech span {
-  font-size: var(--text-sm);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background-color: var(--color-bg-alt);
   font-weight: var(--font-medium);
   color: var(--color-text);
-  background-color: var(--color-bg-alt);
-  padding: var(--space-2) var(--space-4);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--color-border);
+  font-size: var(--text-xs);
+  transition: border-color var(--transition-fast), color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.project-page__tech span:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  transform: translateY(-2px);
 }
 
 /* Features List */
@@ -227,6 +235,35 @@ PROJECT GALLERY (Multiple Screenshots)
   .project-page__gallery-item--full {
     grid-column: 1 / -1; 
   }
+}
+
+/* Keep project screenshots readable without letting them dominate the page. */
+.project-page__image-wrapper {
+  display: flex;
+  justify-content: center;
+  max-width: 680px;
+  margin-right: auto;
+  margin-left: auto;
+  background-color: var(--color-bg-alt);
+}
+
+.project-page__image-wrapper > .project-page__image {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+.project-page__gallery-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg-alt);
+}
+
+.project-page__gallery-item .project-page__image {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
 }
 /* ===================================
 PROJECT GALLERY
