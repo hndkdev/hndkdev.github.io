@@ -19,7 +19,7 @@
 }
 
 .about__text p {
-  font-size: var(--text-lg);
+  font-size: var(--text-reading);
   color: var(--color-text-muted);
   line-height: var(--leading-relaxed);
   margin-bottom: var(--space-6);
