@@ -11,7 +11,7 @@
 
 .projects__header p {
   color: var(--color-text-muted);
-  font-size: var(--text-lg);
+  font-size: var(--text-reading);
   max-width: 600px;
 }
 
@@ -141,7 +141,7 @@
 }
 
 .project-card__desc {
-  font-size: var(--text-sm);
+  font-size: var(--text-base);
   color: var(--color-text-muted);
   line-height: var(--leading-relaxed);
   margin-bottom: var(--space-4);
