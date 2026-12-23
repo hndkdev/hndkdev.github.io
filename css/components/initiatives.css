@@ -30,7 +30,7 @@
 .initiatives .section-description {
   max-width: 620px;
   color: var(--color-text-muted);
-  font-size: var(--text-lg);
+  font-size: var(--text-reading);
 }
 
 .initiative-card {
@@ -130,7 +130,7 @@ html.dark .initiative-card__status {
   border-radius: var(--radius-lg);
   color: var(--color-text-muted);
   background-color: var(--color-bg);
-  font-size: var(--text-lg);
+  font-size: var(--text-reading);
   line-height: var(--leading-relaxed);
 }
 
@@ -169,7 +169,6 @@ html.dark .initiative-card__status {
 
 .initiative-card__details strong {
   color: var(--color-primary);
-  font-size: var(--text-base);
   line-height: var(--leading-relaxed);
 }
 
@@ -243,7 +242,7 @@ html.dark .initiative-card__status {
 
   .initiative-card__content > p {
     padding: var(--space-5);
-    font-size: var(--text-base);
+    font-size: var(--text-reading);
     overflow-wrap: anywhere;
   }
 
