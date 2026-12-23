@@ -3,11 +3,12 @@
    =================================== */
 
 .navbar {
- position: fixed;
- top: 12px;
- left: 12px;
- right: 12px;
- height: var(--navbar-height);
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  width: min(1120px, calc(100% - 32px));
+  height: var(--navbar-height);
+  transform: translateX(-50%);
   background-color: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
